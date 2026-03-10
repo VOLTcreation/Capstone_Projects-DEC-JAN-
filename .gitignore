@@ -1,0 +1,8 @@
+# Ignore the massive model files
+*.pkl
+*.zip
+*.csv
+
+# Ignore local environment folders
+venv/
+.env
