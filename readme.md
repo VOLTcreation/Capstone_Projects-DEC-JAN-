@@ -70,8 +70,8 @@ streamlit run app.py
 ## � Research & Model Training
 The machine learning portion of this project was developed and cross‑validated in a cloud environment to take advantage of GPU acceleration.
 
-* **Training Notebook:** [View my Google Colab Notebook](INSERT_YOUR_COLAB_LINK_HERE)
-* **Dataset:** [Kaggle: Flight Delay Prediction 2022-2023](https://www.kaggle.com/datasets/robikscube/flight-delay-prediction-2022-2023)
+* **Training Notebook:** [View my Google Colab Notebook](https://colab.research.google.com/drive/1XuBMX12cbewgiVOz2dHJJ2gMw1WCEv_4?usp=sharing)
+* **Dataset:** [Flight Delay Dataset 2018-2024](https://www.kaggle.com/datasets/shubhamsingh42/flight-delay-dataset-2018-2024)
 
 Within the notebook you can explore the end-to-end pipeline, including:
 
